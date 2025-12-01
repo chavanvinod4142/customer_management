@@ -1,0 +1,56 @@
+{
+    "CUST-2C37F7": {
+        "customer_id": "CUST-2C37F7",
+        "name": "Pranay Pinjarkar",
+        "email": "pinjarkarpranay@gmail.com",
+        "phone": "9518332183",
+        "orders": [
+            {
+                "order_id": "ORD-50CE45",
+                "product_name": "Laptop",
+                "price": 70000.0
+            },
+            {
+                "order_id": "ORD-054553",
+                "product_name": "Samsung S22",
+                "price": 120000.0
+            }
+        ]
+    },
+    "CUST-C2074B": {
+        "customer_id": "CUST-C2074B",
+        "name": "Ajay",
+        "email": "ajay@gmail.com",
+        "phone": "1234567890",
+        "orders": [
+            {
+                "order_id": "ORD-A2BED5",
+                "product_name": "IPhone 16",
+                "price": 80000.0
+            },
+            {
+                "order_id": "ORD-03AEF6",
+                "product_name": "Laptop",
+                "price": 50000.0
+            },
+            {
+                "order_id": "ORD-66216C",
+                "product_name": "Home Theater",
+                "price": 10000.0
+            }
+        ]
+    },
+    "CUST-248D9F": {
+        "customer_id": "CUST-248D9F",
+        "name": "Vivek",
+        "email": "vivek@gmail.com",
+        "phone": "9865786535",
+        "orders": [
+            {
+                "order_id": "ORD-1EAD2A",
+                "product_name": "Laptop",
+                "price": 100000.0
+            }
+        ]
+    }
+}
